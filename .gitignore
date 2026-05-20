@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.yarn/
+
+# Build
+.next/
+.build/
+out/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Prisma
+node_modules/.prisma/
+
+# Deploy
+.deploy/
+
+# Abacus internal
+.abacus.donotdelete
